@@ -5,28 +5,28 @@
 class Prism < Formula
   desc "One provider config, every AI agent — sync API providers across Claude Code, Codex, Gemini CLI and more"
   homepage "https://github.com/chiga0/prism-switch"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/chiga0/prism-switch/releases/download/v0.1.0/prism-switch_0.1.0_darwin_arm64.tar.gz"
-      sha256 "59e5d30ce0e9a468817830eb45de44d96f4612fb77c2c6d23f3aefa16327e664"
+      url "https://github.com/chiga0/prism-switch/releases/download/v0.2.0/prism-switch_0.2.0_darwin_arm64.tar.gz"
+      sha256 "7ad5cd257b17bfe1f5d5d5e421491920d4fe0697c5f86f9c088f4a0406a0356b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chiga0/prism-switch/releases/download/v0.1.0/prism-switch_0.1.0_darwin_amd64.tar.gz"
-      sha256 "7f1ae8db625338534065b1ce686299dfd5a69c57e76742ae806c8de11e1a6d4a"
+      url "https://github.com/chiga0/prism-switch/releases/download/v0.2.0/prism-switch_0.2.0_darwin_amd64.tar.gz"
+      sha256 "09881d3adc4aaf1f8273d0beef84309d31cf36f3b5f000149f630135cb7dc98e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/chiga0/prism-switch/releases/download/v0.1.0/prism-switch_0.1.0_linux_arm64.tar.gz"
-      sha256 "e6741845c4bc8f324f3bab9a173ea9f7618eb1c86aa60c2813c8fc9c79652448"
+      url "https://github.com/chiga0/prism-switch/releases/download/v0.2.0/prism-switch_0.2.0_linux_arm64.tar.gz"
+      sha256 "ce542fe599377c797d62b9c30ce6266c602514d2f1129344eb5a8e2f44ebdcb2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chiga0/prism-switch/releases/download/v0.1.0/prism-switch_0.1.0_linux_amd64.tar.gz"
-      sha256 "a34af1dcc8ca60226fe2c86c161949f0777def884c832cb98d1dd68c252cd2fd"
+      url "https://github.com/chiga0/prism-switch/releases/download/v0.2.0/prism-switch_0.2.0_linux_amd64.tar.gz"
+      sha256 "7e7e5fa0a2d646c32dacda90e0ec6e293bdb043e6f3ae0950290c0e0e6ddfcf5"
     end
   end
 
